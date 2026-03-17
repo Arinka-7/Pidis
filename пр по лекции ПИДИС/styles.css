@@ -1,0 +1,42 @@
+h1 {
+  color: red;
+}
+p, li {
+  color: green;
+}
+ul {
+  list-style-type: square;
+}
+.special {
+  color: orange;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: none; 
+  color: hotpink;
+}
+li.special {
+  color: orange;
+  font-weight: bold;
+}
+li em {
+  color: purple;
+}
+h1 + p {
+  color: green;
+}
+a:link {
+  color: hotpink;
+}
+a:visited {
+  color: green;
+}
+a:hover {
+  text-decoration: none;
+  color: blue;
+}
+body h1 + p .special {
+  color: yellow;
+  background-color: black;
+  padding: 5px;
+}
